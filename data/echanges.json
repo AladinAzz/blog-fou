@@ -51,7 +51,7 @@
       "texte": "J’ai rédigé l’introduction de mon mémoire sur l’enseignement de l’oral. J’ai utilisé des formules repérées dans les concordances.",
       "fichier": "intro-memoire-Aicha.pdf",
       "reponses": [
-        { "auteur": "Hiba AZZOUZ", "role": "prof", "date": "9 nov.", "texte": "Ton contexte est bien posé. Ta problématique est encore une question fermée (réponse oui/non) : essaie de la reformuler avec « dans quelle mesure… » ou « comment… ». Remplis ensuite la grille du mémoire, section 1.", "lien": { "texte": "Phraséologie de la problématique", "url": "phraseologie/problematique.html" } }
+        { "auteur": "Hiba AZZOUZ", "role": "prof", "date": "9 nov.", "texte": "Ton contexte est bien posé. Ta problématique est encore une question fermée (réponse oui/non) : essaie de la reformuler avec « dans quelle mesure… » ou « comment… ». Remplis ensuite la grille du mémoire, section 1.", "lien": { "texte": "Le texte de la problématique", "url": "phraseologie/problematique.html" } }
       ]
     }
   ]
